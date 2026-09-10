@@ -1,0 +1,118 @@
+/* =====================================================================
+   SmartBuild Design Tokens — Brand Book v2.5 (locked, no substitutions)
+   Single source of truth for colour, typography, spacing and elevation.
+   Import this file once at the app root; consume via var(--sb-*).
+   ===================================================================== */
+
+:root {
+  /* ---------------------------------------------------------------
+     Core palette — SIX colours only. One named navy. No green.
+     --------------------------------------------------------------- */
+  --sb-navy:        #0B1F3A; /* Deep Navy — authority: headers, nav, primary buttons/anchors, dark sections */
+  --sb-blue:        #1EA7E1; /* Light Blue — secondary accent: links, icons, section markers, rules */
+  --sb-orange:      #F28C28; /* Orange — CTA / emphasis / warning ONLY, never a flood */
+  --sb-white:       #FFFFFF; /* White — canvas */
+  --sb-gray:        #EEF1F4; /* Light Gray — panels, table fills, dividers, card backgrounds */
+  --sb-charcoal:    #2F3437; /* Charcoal — body text (never pure black) */
+
+  /* ---------------------------------------------------------------
+     Derived navy ramp — NOT new brand colours. Shades of navy only.
+     --------------------------------------------------------------- */
+  --sb-navy-900:    #081629; /* hero depth / dark footer base */
+  --sb-navy-700:    #0B1F3A; /* = --sb-navy (anchor) */
+  --sb-navy-500:    #3C4C61; /* secondary panels / hover / active */
+  --sb-navy-300:    #6D7989; /* muted text / captions on light */
+  --sb-navy-100:    #DADDE1; /* subtle tint fills / borders */
+
+  /* ---------------------------------------------------------------
+     Semantic aliases — reference tokens, never raw hex, in components.
+     --------------------------------------------------------------- */
+  --sb-bg:              var(--sb-white);
+  --sb-bg-panel:        var(--sb-gray);
+  --sb-bg-dark:         var(--sb-navy);
+  --sb-bg-dark-deep:    var(--sb-navy-900);
+
+  --sb-text:            var(--sb-charcoal); /* body copy */
+  --sb-text-muted:      var(--sb-navy-300); /* captions / secondary */
+  --sb-text-on-dark:    var(--sb-white);
+  --sb-heading:         var(--sb-navy);
+
+  --sb-link:            var(--sb-blue);
+  --sb-link-hover:      var(--sb-navy-500);
+
+  --sb-border:          var(--sb-navy-100);
+  --sb-divider:         var(--sb-navy-100);
+
+  --sb-primary:         var(--sb-navy);   /* primary button / anchor */
+  --sb-primary-hover:   var(--sb-navy-500);
+  --sb-primary-text:    var(--sb-white);
+
+  --sb-accent:          var(--sb-blue);   /* icons, section markers, structural rules */
+
+  --sb-cta:             var(--sb-orange); /* CTA / emphasis / warning only */
+  --sb-cta-hover:       #D97A1C;          /* derived darker orange for hover states */
+  /* Orange needs dark text for AA contrast — white on orange fails.
+     Use --sb-cta-text for any label sitting on an orange fill. */
+  --sb-cta-text:        var(--sb-navy);
+
+  --sb-warning:         var(--sb-orange);
+
+  /* Table system (hard contrast rule) */
+  --sb-table-header-primary-bg:   var(--sb-navy);
+  --sb-table-header-primary-text: var(--sb-white);
+  --sb-table-header-secondary-bg:   var(--sb-gray);
+  --sb-table-header-secondary-text: var(--sb-navy);
+  --sb-table-row-fill:            var(--sb-gray);
+  --sb-table-border:              var(--sb-navy-100);
+
+  /* ---------------------------------------------------------------
+     Typography — sans-serif only. Geometric sans stack, no serif.
+     --------------------------------------------------------------- */
+  --sb-font-sans: "Inter", "Aptos", system-ui, -apple-system, "Segoe UI",
+                  Roboto, "Helvetica Neue", Arial, sans-serif;
+  --sb-font-body: var(--sb-font-sans);
+  --sb-font-heading: var(--sb-font-sans);
+
+  /* Web type scale (root = 16px). Print spec in comments (pt).
+     Web body floored at 16px per brand rule — never smaller for body copy. */
+  --sb-fs-h1:      clamp(2rem, 1.4rem + 2.2vw, 2.5rem); /* 32–40px  | print H1 24–30pt */
+  --sb-fs-h2:      1.25rem;   /* 20px  | print H2 13–16pt */
+  --sb-fs-h3:      1.125rem;  /* 18px */
+  --sb-fs-body:    1rem;      /* 16px  | print body 9–11pt (floored) */
+  --sb-fs-body-lg: 1.125rem;  /* 18px */
+  --sb-fs-ui:      0.875rem;  /* 14px  | dense UI / table text 7.5–9pt */
+  --sb-fs-caption: 0.75rem;   /* 12px  | caption / note 6.5–8pt */
+
+  --sb-fw-regular:  400;
+  --sb-fw-medium:   500;
+  --sb-fw-semibold: 600;
+  --sb-fw-bold:     700;
+
+  --sb-lh-tight:   1.15; /* headings */
+  --sb-lh-snug:    1.35;
+  --sb-lh-body:    1.6;  /* body copy */
+
+  --sb-tracking-tight:  -0.01em;
+  --sb-tracking-normal: 0;
+  --sb-tracking-caps:   0.08em; /* AFRICA descriptor, eyebrows */
+
+  /* ---------------------------------------------------------------
+     Spacing scale (4px base) & radius & elevation
+     --------------------------------------------------------------- */
+  --sb-space-1: 0.25rem;  /*  4px */
+  --sb-space-2: 0.5rem;   /*  8px */
+  --sb-space-3: 0.75rem;  /* 12px */
+  --sb-space-4: 1rem;     /* 16px */
+  --sb-space-5: 1.5rem;   /* 24px */
+  --sb-space-6: 2rem;     /* 32px */
+  --sb-space-7: 3rem;     /* 48px */
+  --sb-space-8: 4rem;     /* 64px */
+
+  --sb-radius-sm: 4px;
+  --sb-radius-md: 8px;
+  --sb-radius-lg: 12px;
+
+  --sb-shadow-sm: 0 1px 2px rgba(8, 22, 41, 0.08);
+  --sb-shadow-md: 0 4px 12px rgba(8, 22, 41, 0.10);
+  --sb-shadow-lg: 0 12px 32px rgba(8, 22, 41, 0.14);
+}

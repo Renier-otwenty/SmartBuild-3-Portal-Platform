@@ -1,0 +1,74 @@
+/* =====================================================================
+   SmartBuild Typography — Brand Book v2.5 (locked)
+   Sans-serif only. No serif headings anywhere. Replaces any Lora /
+   decorative font. Import AFTER tokens.css.
+
+   Web font: this stack leads with "Inter" (a clean geometric sans, the
+   closest freely-available match to Aptos). Self-host Inter and include
+   its @font-face, or the stack falls back to system-ui / Aptos / Arial —
+   all approved sans faces. Do NOT add a serif or display font.
+   ===================================================================== */
+
+html {
+  font-size: 100%; /* 16px root — keeps body copy >= 16px on web */
+}
+
+body {
+  font-family: var(--sb-font-body);
+  font-size: var(--sb-fs-body);
+  font-weight: var(--sb-fw-regular);
+  line-height: var(--sb-lh-body);
+  color: var(--sb-text);
+  background: var(--sb-bg);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--sb-font-heading);
+  color: var(--sb-heading);
+  line-height: var(--sb-lh-tight);
+  letter-spacing: var(--sb-tracking-tight);
+  margin: 0 0 var(--sb-space-4);
+}
+
+h1 { font-size: var(--sb-fs-h1); font-weight: var(--sb-fw-bold); }
+h2 { font-size: var(--sb-fs-h2); font-weight: var(--sb-fw-bold); }
+h3 { font-size: var(--sb-fs-h3); font-weight: var(--sb-fw-semibold); }
+
+p  { margin: 0 0 var(--sb-space-4); }
+
+a {
+  color: var(--sb-link);
+  text-decoration: none;
+}
+a:hover,
+a:focus-visible { color: var(--sb-link-hover); text-decoration: underline; }
+
+small, .sb-caption {
+  font-size: var(--sb-fs-caption);
+  color: var(--sb-text-muted);
+  line-height: var(--sb-lh-snug);
+}
+
+/* Eyebrow / descriptor (e.g. "AFRICA", section markers) */
+.sb-eyebrow {
+  font-size: var(--sb-fs-caption);
+  font-weight: var(--sb-fw-semibold);
+  letter-spacing: var(--sb-tracking-caps);
+  text-transform: uppercase;
+  color: var(--sb-accent);
+}
+
+/* Dense UI / table text */
+.sb-ui-text,
+table.sb-table { font-size: var(--sb-fs-ui); }
+
+/* ---------------------------------------------------------------------
+   Optional utility type classes (mirror the scale without semantics)
+   --------------------------------------------------------------------- */
+.sb-h1 { font-size: var(--sb-fs-h1); font-weight: var(--sb-fw-bold);   line-height: var(--sb-lh-tight); color: var(--sb-heading); }
+.sb-h2 { font-size: var(--sb-fs-h2); font-weight: var(--sb-fw-bold);   line-height: var(--sb-lh-tight); color: var(--sb-heading); }
+.sb-h3 { font-size: var(--sb-fs-h3); font-weight: var(--sb-fw-semibold); }
+.sb-body    { font-size: var(--sb-fs-body); }
+.sb-body-lg { font-size: var(--sb-fs-body-lg); }
