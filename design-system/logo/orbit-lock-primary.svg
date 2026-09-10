@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 72" role="img" aria-label="SmartBuild Africa">
+  <title>SmartBuild Africa — primary lockup</title>
+  <!-- PRIMARY LOCKUP: icon + "SmartBuild" wordmark + "AFRICA" descriptor, horizontal.
+       Use for headers / footers / nav on light backgrounds.
+       Clear space = 1X (X = node height) on all sides. Min width 100px on screen.
+       NOTE: wordmark is set live in the brand sans stack; convert text to outlines
+       before shipping as a static distributed asset. -->
+
+  <!-- Orbit Lock icon (56px), left, vertically centred -->
+  <g transform="translate(8,8) scale(0.875)">
+    <path d="M 51.24 21.33 A 22 22 0 1 1 42.67 12.76"
+          fill="none" stroke="#0B1F3A" stroke-width="6" stroke-linecap="round"/>
+    <rect x="20" y="36" width="5" height="8"  rx="2" fill="#1EA7E1"/>
+    <rect x="28" y="30" width="5" height="14" rx="2" fill="#1EA7E1"/>
+    <rect x="36" y="24" width="5" height="20" rx="2" fill="#1EA7E1"/>
+    <rect x="42" y="11" width="11" height="11" rx="2.5" fill="#F28C28"/>
+  </g>
+
+  <!-- Wordmark -->
+  <text x="80" y="42"
+        font-family="Inter, Aptos, system-ui, 'Segoe UI', Arial, sans-serif"
+        font-size="30" font-weight="700" letter-spacing="-0.5" fill="#0B1F3A">SmartBuild</text>
+
+  <!-- Descriptor -->
+  <text x="82" y="58"
+        font-family="Inter, Aptos, system-ui, 'Segoe UI', Arial, sans-serif"
+        font-size="11" font-weight="600" letter-spacing="4" fill="#1EA7E1">AFRICA</text>
+</svg>

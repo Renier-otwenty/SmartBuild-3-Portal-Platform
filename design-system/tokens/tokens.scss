@@ -1,0 +1,53 @@
+// =====================================================================
+// SmartBuild Design Tokens (SCSS) — Brand Book v2.5 (locked)
+// Mirror of tokens.css for SCSS-based build pipelines.
+// Prefer the CSS custom properties (tokens.css) at runtime; use these
+// SCSS variables only for build-time computation (colour math, maps).
+// =====================================================================
+
+// Core palette — six colours only, one named navy, no green.
+$sb-navy:     #0B1F3A; // Deep Navy   — authority
+$sb-blue:     #1EA7E1; // Light Blue  — secondary accent
+$sb-orange:   #F28C28; // Orange      — CTA / emphasis / warning only
+$sb-white:    #FFFFFF; // White       — canvas
+$sb-gray:     #EEF1F4; // Light Gray  — panels, table fills, dividers
+$sb-charcoal: #2F3437; // Charcoal    — body text (never pure black)
+
+// Derived navy ramp — shades of navy, not new brand colours.
+$sb-navy-900: #081629;
+$sb-navy-700: #0B1F3A;
+$sb-navy-500: #3C4C61;
+$sb-navy-300: #6D7989;
+$sb-navy-100: #DADDE1;
+
+// Semantic aliases
+$sb-bg:            $sb-white;
+$sb-bg-panel:      $sb-gray;
+$sb-bg-dark:       $sb-navy;
+$sb-text:          $sb-charcoal;
+$sb-text-muted:    $sb-navy-300;
+$sb-heading:       $sb-navy;
+$sb-link:          $sb-blue;
+$sb-primary:       $sb-navy;
+$sb-accent:        $sb-blue;
+$sb-cta:           $sb-orange;
+$sb-cta-text:      $sb-navy;   // dark text on orange — white fails AA
+$sb-border:        $sb-navy-100;
+
+// Typography — sans-serif only, geometric sans stack.
+$sb-font-sans: "Inter", "Aptos", system-ui, -apple-system, "Segoe UI",
+               Roboto, "Helvetica Neue", Arial, sans-serif;
+
+$sb-fw-regular:  400;
+$sb-fw-semibold: 600;
+$sb-fw-bold:     700;
+
+// Palette map for iteration / validation.
+$sb-palette: (
+  "navy":     $sb-navy,
+  "blue":     $sb-blue,
+  "orange":   $sb-orange,
+  "white":    $sb-white,
+  "gray":     $sb-gray,
+  "charcoal": $sb-charcoal,
+);
